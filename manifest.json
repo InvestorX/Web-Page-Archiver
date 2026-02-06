@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Web Page Archiver",
+  "version": "1.0.0",
+  "description": "ウェブページをMarkdown/HTML形式でアーカイブし、画像を別ファイルとして保存します",
+  "permissions": [
+    "activeTab",
+    "downloads",
+    "scripting"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": "icons/icon128.png"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "128": "icons/icon128.png"
+  }
+}

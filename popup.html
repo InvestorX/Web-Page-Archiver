@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web Page Archiver</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>📦 Web Archiver</h1>
+    </header>
+
+    <main class="main">
+      <div class="page-info" id="pageInfo">
+        <p class="page-title" id="pageTitle">ページを読み込み中...</p>
+        <p class="page-url" id="pageUrl"></p>
+      </div>
+
+      <div class="options">
+        <label class="option-label">保存形式</label>
+        <div class="format-selector">
+          <button class="format-btn" data-format="markdown">Markdown</button>
+          <button class="format-btn active" data-format="html">HTML</button>
+        </div>
+      </div>
+
+      <div class="selector-options">
+        <label class="option-label">対象セレクタ</label>
+        <input type="text" id="selectorInput" class="selector-input" value="[class*='p-article__content']"
+          placeholder="CSSセレクタを入力">
+      </div>
+
+      <button class="archive-btn" id="archiveBtn">
+        <span class="btn-icon">💾</span>
+        <span class="btn-text">アーカイブ</span>
+      </button>
+
+      <div class="status" id="status"></div>
+    </main>
+  </div>
+
+  <script src="lib/jszip.min.js"></script>
+  <script src="popup.js"></script>
+</body>
+
+</html>
